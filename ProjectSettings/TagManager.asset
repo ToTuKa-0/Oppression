@@ -8,6 +8,8 @@ TagManager:
   - Block
   - BorderLine
   - OutLinr
+  - Barrier
+  - Buff
   layers:
   - Default
   - TransparentFX
