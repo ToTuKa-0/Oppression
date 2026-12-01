@@ -1050,6 +1050,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: Ball
       objectReference: {fileID: 0}
+    - target: {fileID: 6569454765370463640, guid: 688bd301b82676c409d9bab97eb14697, type: 3}
+      propertyPath: ballPrefab_
+      value: 
+      objectReference: {fileID: 5761152816258272109, guid: 688bd301b82676c409d9bab97eb14697, type: 3}
+    - target: {fileID: 6569454765370463640, guid: 688bd301b82676c409d9bab97eb14697, type: 3}
+      propertyPath: barrierPrefab_
+      value: 
+      objectReference: {fileID: 5255446546803704423, guid: e3f6352d2ad7c83458e9608ed1c9019e, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
